@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x" href="imgsocial/GTU_Logo.png">
+    <title>Administración</title>
+</head>
+<body>
+    <main class="admin-container">
+        <header>
+            <h1>¡Bienvenido!</h1>
+            <h2>¿Que deseas hacer hoy?</h2>
+        </header>
+        <nav class="option-container">
+            <button type="button" onclick="mostrarSeccion(section-history)" value="consultar"><label for="consultar">Historial</label>
+            <button type="button" onclick="mostrarSeccion(section-add)" value="agregar"><label for="agregar">Agregar</label>
+        </nav>
+            <hr>
+            <section id="section-history" class="vista">
+                <table class="show-history">
+                    <tr>
+                        <th>MATRICULA</th>
+                        <th>NOMBRE</th>
+                        <th>FECHA</th>
+                        <th>PLANTEL</th>
+                        <th>CARRERA</th>
+                        <th>GRADO</th>
+                        <th>TURNO</th>
+                    </tr>
+                    <tr>
+                        <td for="matricula"></td>
+                        <td for="nombre"></td>
+                        <td></td>
+                        <td for="plantel"></td>
+                        <td for="carrera"></td>
+                        <td for="grado"></td>
+                        <td for="turno"></td>
+                    </tr>
+                </table>
+                <table class="show-history-pay">
+                    <tr>
+                        <th>MES</th>
+                        <th>MONTO</th>
+                        <th></th>
+                        <th></th>
+                    </tr>
+                    <hr>
+                    <tr>
+                        <th for="mes"></th>
+                        <th for="monto"></th>
+                    </tr>
+                </table>
+            </section>
+                <section id="section-add" class="vista">
+                    <table class="add-user">
+                       <tr>
+                            <th>MATRICULA</th>
+                            <th>NOMBRE</th>
+                            <th>APELLIDOS</th>
+                            <th>FECHA</th>
+                            <th>PLANTEL</th>
+                            <th>CARRERA</th>
+                            <th>GRADO</th>
+                            <th>TURNO</th>
+                        </tr>
+                        <tr>
+                            <td><input type="text" id="matricula" for="matricula" pattern="[0,9]{5}" title="Solo numeros" maxlength="5" required></td>
+                            <td><input type="text" id="nombre" for="nombre" pattern="a-z-A-Z-ú\s" title="Nombre/s" maxlength="18" required></td>
+                            <td><input type="text" id="apellidos" for="apellidos" pattern="a-z-A-Z-ú/s" title="Apellidos" maxlength="18" required></td>
+                            <td></td>
+                            <td for="plantel"></td>
+                            <td for="carrera">
+                                <select name="carrera" id="carrera">
+                                    <option value=""></option>
+                                    <option value="contaduria">CONTADURÍA</option>
+                                    <option value="administracio">ADMINISTRACION DE EMPRESAS</option>
+                                    <option value="criminologia">CRIMINOLGÍA Y CRIMINALÍSTICA</option>
+                                    <option value="nutriologia">NUTRIOLOGÍA</option>
+                                    <option value="enfermeria">ENFERMERÍA</option>
+                                    <option value="derecho">DERECHO</option>
+                                    <option value="psicologia">PSICOLOGÍA</option>
+                                    <option value="pedagogia">PEDAGOGÍA</option>
+                                    <option value="arquitectura">ARQUITECTURA</option>
+                                    <option value="industrial">INGENIERIA INDUSTRIAL</option>
+                                    <option value="sistemas">INGENIERIA EN SISTEMAS COMPUTACIONALES</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select name="grado" id="grado" title="Escoge el grado" required>
+                                    <option value=""></option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                </select>
+                            </td>
+                            <td><select name="turno" id="turno" title="Selecciona un turno" required>
+                                <option value=""></option>
+                                <option value="matutino">MATUTINO</option>
+                                <option value="vespertino">VESPERTINO</option>
+                                <option value="ejecutivo">EJECUTIVO</option>
+                            </select></td>
+                        </tr>
+                    </table>
+                </section>
+    </main>
+</body>
+</html>

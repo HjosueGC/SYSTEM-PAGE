@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema de pagos">
+    <link rel="stylesheet" href="login.css">
+    <link rel="icon" type="image/x" href="imgsocial/GTU_Logo.png">
+    <title>SISTEMA DE PAGOS GTU</title>
+
+</head>
+
+<body>
+    <main class="login-container">
+        <section class="login-card">
+            <header> <H1>Iniciar Sesion</H1>
+                <h2>¡Bienvenido!</h2>
+                <P>Recuerda usar tu correo institucional</P>
+            </header>
+            <form id="loginform" action="/control_api/login.php" method="POST">
+
+                <div class="form-control">
+                    <label for="usuario">Correo Institucional</label>
+                        <input type="email" id="usuario" name="usuario" placeholder="example@tecnaucalpan.mx" pattern=".+@tecnaucalpan\.mx" title="Correo Institucional" required>
+                </div>
+                <div class="form-control">
+                    <label for="password">Contraseña</label>
+                        <input type="password" name="user_password" id="password" placeholder="**********" required>
+                </div>
+                <button type="submit" onclick="probarLogin()" class="btn-primary">Iniciar Sesion</button>
+            </form>
+                <p>Siguenos en nuestras redes sociales:</p>
+        <section class="img-social">
+                <a href="https://www.facebook.com/grupotecnologicouniversitario/?locale=es_LA" rel="noopenernoreferrer"><img src="imgsocial/logo_facebook.png" alt="Logo Facebook"></a>
+                <a href="https://www.instagram.com/gtunaucalpan/" rel="noopenernoreferrer"><img src="imgsocial/logo_instagram.svg" alt="logo Instagram"></a>
+                <a href="https://tunaucalpan.com/" rel="noopenernoreferrer"><img src="imgsocial/GTU_Logo.png" alt="Logo GTU""></a>
+        </section>
+
+        </section>
+
+   
+
+        <footer class="footer-legal">
+                        <br>
+                <p>&copy;2026 Grupo Tecnologico Universitario Campus Naucalpan</p><hr>
+                <p>Todos los derechos reservados ! Ingeniería en Sistemas Computacionales</p>
+            </footer>
+
+
+    </main>    
+    
+</body>
+
+</html>
